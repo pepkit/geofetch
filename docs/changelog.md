@@ -115,7 +115,7 @@
 - `geofetch` will now re-try a failed prefetch 3 times and warn if unsuccessful.
 - Fixed a bug that prevented writing metadata in python3.
 - More robust SOFT line parsing
-- Use [`logmuse`](http://logmuse.databio.org/en/latest/) for messaging
+- Use [`logmuse`](https://github.com/databio/logmuse) for messaging
 - Improve modularity to facilitate non-CLI use if desired
 - Better documentation
 

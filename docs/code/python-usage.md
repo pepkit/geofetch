@@ -44,7 +44,13 @@ geof = Geofetcher(processed=True, data_source="all")
 
 
 ```python
-geof = Geofetcher(processed=True, data_source="all", const_limit_project = 20, const_limit_discard = 500, attr_limit_truncate = 10000 )
+geof = Geofetcher(
+    processed=True,
+    data_source="all",
+    const_limit_project=20,
+    const_limit_discard=500,
+    attr_limit_truncate=10000,
+)
 ```
 
     Metadata folder: /home/bnt4me/Virginia/repos/geof2/geofetch/docs_jupyter/project_name
@@ -162,7 +168,7 @@ project for samples was created! Now let's look into it.
 
 
 ```python
-len(projects['GSE95654_samples'].samples)
+len(projects["GSE95654_samples"].samples)
 ```
 
 
@@ -178,7 +184,7 @@ Now let's see actual data. first 15 project and 5 clolumns:
 
 
 ```python
-projects['GSE95654_samples'].sample_table.iloc[:15 , :5]
+projects["GSE95654_samples"].sample_table.iloc[:15, :5]
 ```
 
 

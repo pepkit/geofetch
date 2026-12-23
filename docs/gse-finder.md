@@ -14,6 +14,7 @@ ___
 0) Initial Finder object. 
 ```python
 from geofetch import Finder
+
 gse_obj = Finder()
 
 # Optionally: provide filter string and max number of retrieve elements
@@ -22,55 +23,41 @@ gse_obj = Finder(filters="((bed) OR narrow peak) AND Homo sapiens[Organism]", re
 
 1) Get list of all GSE in GEO 
 ```python
-
-gse_list =  gse_obj.get_gse_all()
-
+gse_list = gse_obj.get_gse_all()
 ```
 
 2) Get list of GSE that were uploaded and updated last week
 ```python
-
-gse_list = gse_obj.get_gse_last_week() 
-
+gse_list = gse_obj.get_gse_last_week()
 ```
 
 3) Get list of GSE that were uploaded and updated last 3 month
 ```python
-
 gse_list = gse_obj.get_gse_last_3_month()
-
 ```
 
 4) Get list of GSE that were uploaded and updated in las *number of days*
 ```python
-
 # project that were uploaded in last 5 days:
 gse_list = gse_obj.get_gse_by_day_count(5)
-
 ```
 
 5) Get list of GSE that were uploaded in certain period of time
 ```python
-
 gse_list = gse_obj.get_gse_by_date(start_date="2015/05/05", end_date="2020/05/05")
-
 ```
 
 6) Save last searched list of items to the file
 ```python
-
 gse_obj.generate_file("path/to/the/file")
 
 # if you want to save different list of files you can provide it to the function
 gse_obj.generate_file("path/to/the/file", gse_list=["123", "124"])
-
 ```
 
 7) Compare two lists:
 ```python
-
 new_gse_list = gse_obj.find_differences(list1, list2)
-
 ```
 
 ----

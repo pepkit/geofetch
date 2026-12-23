@@ -84,7 +84,7 @@ geof.get_projects("GSE160204")
 from geofetch import Finder
 
 # initiate Finder (use filters if necessary)
-find_gse = Finder(filters='bed')
+find_gse = Finder(filters="bed")
 
 # get all projects that were found:
 gse_list = find_gse.get_gse_all()

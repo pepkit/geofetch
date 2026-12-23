@@ -5,6 +5,7 @@ Generate geofetch CLI usage documentation.
 Run manually when geofetch CLI interface changes:
     python scripts/generate_cli_usage_docs.py
 """
+
 import subprocess
 
 template = "docs/usage-template.md.tpl"

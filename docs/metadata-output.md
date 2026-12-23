@@ -39,8 +39,7 @@ as peppy Project. It helps save time and processing work.
 
 THe output in this case will be dictionary of projects:
 ```python
-{'key1': (some_project),
- 'key2': (second_project)}
+{"key1": (some_project), "key2": (second_project)}
 ```
 
 More information you can find in tutorial files.

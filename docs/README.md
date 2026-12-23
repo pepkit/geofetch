@@ -11,7 +11,7 @@
 `geofetch` is a command-line tool that downloads and organizes data and metadata from GEO and SRA. When given one or more GEO/SRA accessions, `geofetch` will:
 
   - Download either raw or processed data from either [SRA](https://www.ncbi.nlm.nih.gov/sra) or [GEO](https://www.ncbi.nlm.nih.gov/geo/)
-  - Produce a standardized [PEP](http://pepkit.github.io) sample table. This makes it really easy to run [looper](https://pepkit.github.io/docs/looper/)-compatible pipelines on public datasets by handling data acquisition and metadata formatting and standardization for you.
+  - Produce a standardized [PEP](http://pepkit.github.io) sample table. This makes it really easy to run [looper](https://pep.databio.org/looper/)-compatible pipelines on public datasets by handling data acquisition and metadata formatting and standardization for you.
   - Prepare a project to run with [sraconvert](sra-convert.md) to convert SRA files into FASTQ files.
 
 ![](./img/pipeline.svg)

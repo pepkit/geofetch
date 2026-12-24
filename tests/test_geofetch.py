@@ -1,8 +1,8 @@
 import os
 import shutil
 
-import peppy
 import pytest
+from peprs import peppy
 
 import geofetch
 from geofetch import Geofetcher, utils

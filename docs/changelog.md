@@ -1,5 +1,8 @@
 # Changelog
 
+## [Unreleased]
+- Projects are now built with peprs instead of peppy. They keep peppy's calls and sample values.
+
 
 ## [0.12.9] -- 2025-12-01
 - Improved error handling

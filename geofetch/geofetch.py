@@ -8,10 +8,10 @@ import time
 
 import logmuse
 import pandas as pd
-import peppy
 import requests
 import xmltodict
 import yaml
+from peprs import peppy
 from rich.progress import track
 from ubiquerg import expandpath
 

@@ -66,7 +66,7 @@ However, due to dependencies, some features of GEOfetch may not be available on 
 
 ---
 ### New features available in geofetch 0.11.0:
-1) Now geofetch is available as Python API package. Geofetch can initialize [peppy](http://peppy.databio.org/) projects without downloading any soft files. Example:
+1) Now geofetch is available as Python API package. Geofetch can initialize [peprs](https://pep.databio.org/peprs/) projects without downloading any soft files. Example:
 
 ```python
 from geofetch import Geofetcher

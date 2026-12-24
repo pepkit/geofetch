@@ -1,7 +1,9 @@
 # Changelog
 
-## [Unreleased]
-- Projects are now built with peprs instead of peppy. They keep peppy's calls and sample values.
+## [0.13.0] -- 2026-12-24
+- `Geofetcher.get_projects` now returns [peprs](https://pep.databio.org/peprs/) projects instead of peppy ones. The usual peppy calls (`samples`, `sample_table`, `to_dict`, `description`, `config`) and sample values stay the same. What differs: `isinstance(project, peppy.Project)` is now `False`, `to_dict(extended=True)` labels samples by name unless you pass `orient="records"`, and a few peppy features such as `project["_config"]` are missing. See [what is covered](https://pep.databio.org/peprs/migrate-from-peppy/).
+- geofetch no longer uses peppy itself. If your own code imports peppy, add it to your requirements.
+- The files that the `geofetch` command writes did not change.
 
 
 ## [0.12.9] -- 2025-12-01

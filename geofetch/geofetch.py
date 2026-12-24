@@ -281,7 +281,7 @@ class Geofetcher:
         self, input: str, just_metadata: bool = True, discard_soft: bool = True
     ) -> dict:
         """
-        Fetch projects from GEO|SRA and return peppy projects.
+        Fetch projects from GEO|SRA and return peprs projects.
 
         Args:
             input: GSE number, or path to file of GSE numbers.
@@ -289,7 +289,7 @@ class Geofetcher:
             discard_soft: Clean run, without downloading soft files.
 
         Returns:
-            Peppy project or list of projects, if acc_anno is set.
+            Dictionary of peprs projects.
         """
         self.just_metadata = just_metadata
         self.just_object = True
@@ -362,7 +362,7 @@ class Geofetcher:
             name: Name of the project.
 
         Returns:
-            None or peppy Project.
+            None or peprs Project.
         """
 
         if name is not None:
@@ -1047,11 +1047,11 @@ class Geofetcher:
         Args:
             processed_metadata: List of dictionaries with files metadata.
             file_annotation_path: The path to the metadata file that has to be saved.
-            just_object: True if you want to get peppy object without saving file.
+            just_object: True if you want to get a peprs project without saving file.
             gse_meta_dict: Dict of metadata fetched from one experiment.
 
         Returns:
-            None, or peppy Project.
+            None, or peprs Project.
         """
         if len(processed_metadata) == 0:
             _LOGGER.info(
@@ -1157,7 +1157,7 @@ class Geofetcher:
             gse_meta_dict: Dict of experiment metadata stored in GSE.
 
         Returns:
-            None or peppy Project.
+            None or peprs Project.
         """
         try:
             assert len(metadata_dict) > 0

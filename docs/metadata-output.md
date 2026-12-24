@@ -35,7 +35,7 @@ ____
 # geofetch - Geofetcher using Python
 
 user can use geofetch in Python without saving any files. All the geofetch projects will be automatically downloaded
-as peppy Project. It helps save time and processing work.
+as peprs Projects. It helps save time and processing work.
 
 THe output in this case will be dictionary of projects:
 ```python

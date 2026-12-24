@@ -2,12 +2,12 @@
 
 ♪♫*•♪♪♫*•♪♪♫*•♪♪♫*•♪♪♫*
 
-Geofetch provides python functions to fetch metadata and metadata from GEO and SRA by using python language. `get_project` function returns dictionary of peppy projects that were found using filters and input you specified.
- peppy is a Python package that provides an API for handling standardized project and sample metadata. 
+Geofetch provides python functions to fetch metadata and metadata from GEO and SRA by using python language. `get_project` function returns dictionary of peprs projects that were found using filters and input you specified.
+ peprs is a Python package that provides an API for handling standardized project and sample metadata. 
  
 More information you can get here:
  
-http://peppy.databio.org/en/latest/
+https://pep.databio.org/peprs/
 
 http://pep.databio.org/en/2.0.0/
 
@@ -164,7 +164,7 @@ projects.keys()
 
 project for samples was created! Now let's look into it.
 
-\* the values of the dictionary are peppy projects. More information about peppy Project you can find in the documentation: http://peppy.databio.org/en/latest/
+\* the values of the dictionary are peprs projects. More information about peprs Project you can find in the documentation: https://pep.databio.org/peprs/
 
 
 ```python

@@ -349,4 +349,4 @@ cat PEP_samples/GSE185701_samples.yaml
     
 
 
-Now we have easy access to this data by using [peppy](http://peppy.databio.org/en/latest/) package in python or [pepr](https://code.databio.org/pepr/) in r in further analysis 
+Now we have easy access to this data by using [peprs](https://pep.databio.org/peprs/) package in python or [pepr](https://code.databio.org/pepr/) in r in further analysis 

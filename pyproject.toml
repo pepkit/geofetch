@@ -4,7 +4,7 @@ version = "0.12.11"
 description = "Downloads data and metadata from GEO and SRA and creates standard PEPs."
 readme = "README.md"
 license = "BSD-2-Clause"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [
     { name = "Oleksandr Khoroshevskyi" },
     { name = "Nathan Sheffield" },
@@ -15,7 +15,6 @@ keywords = ["project", "bioinformatics", "sequencing", "ngs", "workflow"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "License :: OSI Approved :: BSD License",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",

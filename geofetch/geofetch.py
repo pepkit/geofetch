@@ -140,7 +140,7 @@ class Geofetcher:
                 Any attribute with more than X characters will truncate to the first X, where X is a number of characters
                 (Default: 500).
             max_soft_size: Optional: Max size of soft file.
-                Supported input formats: 12B, 12KB, 12MB, 12GB. [Default value: 1GB].
+                Supported input formats: 12B, 12KB, 12MB, 12GB. (Default value: 1GB).
             processed: Download processed data (Default: download raw data).
             data_source: Specifies the source of data on the GEO record to retrieve processed data,
                 which may be attached to the collective series entity, or to individual samples. Allowable values are:
@@ -153,18 +153,18 @@ class Geofetcher:
                 Ignored unless 'processed' flag is set. (Default: $GEODATA:).
             split_experiments: Split SRR runs into individual samples. By default, SRX experiments with multiple SRR
                 Runs will have a single entry in the annotation table, with each run as a separate row in the
-                subannotation table. This setting instead treats each run as a separate sample [Works with raw data].
+                subannotation table. This setting instead treats each run as a separate sample (Works with raw data).
             bam_folder: Optional: Specify folder of bam files. Geofetch will not download sra files when
-                corresponding bam files already exist. (Default: $SRABAM:) [Works with raw data].
+                corresponding bam files already exist. (Default: $SRABAM:) (Works with raw data).
             fq_folder: Optional: Specify folder of fastq files. Geofetch will not download sra files when corresponding
-                fastq files already exist. (Default: $SRAFQ:) [Works with raw data].
-            use_key_subset: Use just the keys defined in this module when writing out metadata. [Works with raw data].
+                fastq files already exist. (Default: $SRAFQ:) (Works with raw data).
+            use_key_subset: Use just the keys defined in this module when writing out metadata. (Works with raw data).
             sra_folder: Optional: Specify a location to store sra files.
-            bam_conversion: Optional: set True to convert bam files [Works with raw data].
-            picard_path: Specify a path to the picard jar, if you want to convert fastq to bam [Works with raw data].
+            bam_conversion: Optional: set True to convert bam files (Works with raw data).
+            picard_path: Specify a path to the picard jar, if you want to convert fastq to bam (Works with raw data).
             add_convert_modifier: Add looper SRA convert modifier to config file.
             skip: Skip some accessions. (Default: no skip).
-            opts: opts object [Optional].
+            opts: opts object (Optional).
             max_prefetch_size: Argument to prefetch command's --max-size option.
             kwargs: Other values.
         """
@@ -2205,6 +2205,7 @@ class Geofetcher:
 def main() -> None:
     """Run the geofetch CLI."""
     args = _parse_cmdl(sys.argv[1:])
+    logmuse.logger_via_cli(args, name="geofetch")
     args_dict = vars(args)
     args_dict["args"] = args
     Geofetcher(**args_dict).fetch_all(args_dict["input"])

@@ -2,9 +2,6 @@
 
 from importlib.metadata import PackageNotFoundError, version
 
-import coloredlogs
-import logmuse
-
 from geofetch.finder import Finder
 from geofetch.geofetch import Geofetcher
 
@@ -16,10 +13,3 @@ except PackageNotFoundError:
     __version__ = "unknown"
 
 __all__: list[str] = ["Finder", "Geofetcher", "__version__"]
-
-_LOGGER = logmuse.init_logger("geofetch")
-coloredlogs.install(
-    logger=_LOGGER,
-    datefmt="%H:%M:%S",
-    fmt="[%(levelname)s] [%(asctime)s] %(message)s",
-)

@@ -2205,6 +2205,7 @@ class Geofetcher:
 def main() -> None:
     """Run the geofetch CLI."""
     args = _parse_cmdl(sys.argv[1:])
+    logmuse.logger_via_cli(args, name="geofetch")
     args_dict = vars(args)
     args_dict["args"] = args
     Geofetcher(**args_dict).fetch_all(args_dict["input"])

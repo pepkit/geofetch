@@ -1,6 +1,19 @@
 # Changelog
 
 
+## [0.13.0] -- 2026-12-31
+- Requires Python 3.11 or newer and peppy 0.51 or newer
+- The `--silent`, `--verbosity` and `--logdev` options work; they used to be ignored
+- Importing geofetch in another program no longer sets up logging
+
+## [0.12.11] -- 2026-03-25
+- Requires Python 3.10 or newer
+- Moved package metadata to `pyproject.toml` and removed `setup.py`
+- Updated type hints and docstrings
+
+## [0.12.10] -- 2026-01-22
+- Fixed missing series metadata in the PEP config of processed series files
+
 ## [0.12.9] -- 2025-12-01
 - Improved error handling
 - Fixed incorrect return for processed series metadata
